@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Рецепт тонких блинов на молоке с калькулятором порций. Работает без интернета.">
+  <title>Блинная книга — рецепт тонких блинов</title>
+
+  <!-- Web App Manifest -->
+  <link rel="manifest" href="manifest.json">
+  <!-- Цвет шапки окна / адресной строки (в т. ч. для старых Safari/iOS) -->
+  <meta name="theme-color" content="#d9622b">
+
+  <!-- Поддержка iOS: иконка и режим «как приложение» -->
+  <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Блины">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+  <link rel="icon" type="image/png" href="images/icons/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__brand">
+      <img class="header__icon" src="images/icons/icon-192.png" alt="" width="40" height="40">
+      <span>Блинная книга</span>
+    </div>
+    <span id="net-status" class="status status--online" role="status">в сети</span>
+  </header>
+
+  <main class="container">
+    <article class="recipe">
+      <h1 class="recipe__title">Тонкие блины на молоке</h1>
+      <p class="recipe__meta">⏱ 40 минут · 🍳 сковорода 22 см · сложность: легко</p>
+
+      <img class="recipe__photo" src="images/logo.png" alt="Стопка блинов с маслом и сиропом на тарелке"
+           width="800" height="500">
+
+      <p class="recipe__lead">
+        Классические тонкие блины с кружевными краями. Тесто готовится за 5 минут,
+        а пока оно отдыхает, можно разогреть сковороду и заварить чай.
+      </p>
+
+      <section class="card" aria-labelledby="ingredients-title">
+        <div class="card__head">
+          <h2 id="ingredients-title">Ингредиенты</h2>
+          <div class="portions" aria-label="Количество порций">
+            <button id="btn-minus" class="btn btn--round" type="button" aria-label="Уменьшить порции">−</button>
+            <span><b id="portions">4</b> порц.</span>
+            <button id="btn-plus" class="btn btn--round" type="button" aria-label="Увеличить порции">+</button>
+          </div>
+        </div>
+        <ul id="ingredients" class="ingredients"></ul>
+      </section>
+
+      <section class="card" aria-labelledby="steps-title">
+        <h2 id="steps-title">Приготовление</h2>
+        <ol class="steps">
+          <li><label><input type="checkbox"> Взбейте яйца с сахаром и солью до однородности.</label></li>
+          <li><label><input type="checkbox"> Влейте половину тёплого молока, перемешайте.</label></li>
+          <li><label><input type="checkbox"> Постепенно всыпьте просеянную муку, вымешивая комочки.</label></li>
+          <li><label><input type="checkbox"> Добавьте оставшееся молоко и масло, дайте тесту отдохнуть 15 минут.</label></li>
+          <li><label><input type="checkbox"> Жарьте на разогретой сковороде по 30–40 секунд с каждой стороны.</label></li>
+        </ol>
+        <button id="btn-reset" class="btn" type="button">Сбросить отметки</button>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    Лабораторная работа № 6 · Прогрессивное веб-приложение (PWA)
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
